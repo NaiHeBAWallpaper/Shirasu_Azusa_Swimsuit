@@ -1,3 +1,5 @@
+![Shirasu Azusa (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Shirasu Azusa (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
